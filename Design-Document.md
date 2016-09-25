@@ -1,1 +1,1 @@
-https://docs.google.com/document/d/1AWHVUshDM9ACD9GusYXnIT2YjdnCvtvpnsj5Lm6Crao/edit
+https://docs.google.com/a/ualberta.ca/document/d/1AWHVUshDM9ACD9GusYXnIT2YjdnCvtvpnsj5Lm6Crao/edit?usp=sharing
