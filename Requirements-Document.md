@@ -763,7 +763,7 @@ Tests:
 
 ###As an Additional Resource:
 
-###__4.0 I want to register for an account__
+####__4.0 I want to register for an account__
 
 Use Case Name: AdditionalResourceAccount
 
