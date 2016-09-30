@@ -1,4 +1,3 @@
-## Meeting Notes
 
 ###Sept.14.16 - Client Meeting: 
 
