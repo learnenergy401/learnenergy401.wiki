@@ -18,3 +18,4 @@ https://docs.google.com/a/ualberta.ca/document/d/1ASJeyeCpUYVIsCsimfdP_1oQS4nuId
 
 ##Gantt Chart:
 ![](https://s18.postimg.org/3pv13avyh/Learn_Energy_1.png)
+![](https://s11.postimg.org/61ihxpftv/Learn_Energy_Excel.png)
