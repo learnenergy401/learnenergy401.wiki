@@ -17,4 +17,4 @@ https://docs.google.com/a/ualberta.ca/document/d/1ASJeyeCpUYVIsCsimfdP_1oQS4nuId
 
 
 ##Gantt Chart:
-![](https://s12.postimg.org/mauihi0gt/Learn_Energy.png)
+![](https://s18.postimg.org/3pv13avyh/Learn_Energy_1.png)
