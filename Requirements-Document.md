@@ -545,37 +545,6 @@ Tests:
 1.2 Can a purchaser view their vendors saved?
 
 
-####__2.6 I want to advertise interest in custom training__
-
-Use Case Name: AdvertiseInterest
-
-Participant(s): purchaser
-
-Goal: The purchaser can advertise their interest in custom training
-
-Trigger: Purchasers wants custom training and wants vendors to know
-
-Precondition: Purchaser wants custom training
-
-Postcondition: Vendors see that a purchaser is interested in custom training
-
-General Flow:
-
-1. User goes to profile
-
-2. Clicks on post
-
-3. Posts details in custom training search
-
-Exceptions:
-
-1. Cannot create advertisement: Display an error message (cannot post advertisement) 
-
-Tests:
-
-1.1 Can a vendor see my interest in custom training?
-
-
 ###As an Admin:
 
 ####__3.0 I want to receive notifications__
