@@ -21,3 +21,4 @@ https://docs.google.com/a/ualberta.ca/document/d/1ASJeyeCpUYVIsCsimfdP_1oQS4nuId
 ![](https://s11.postimg.org/61ihxpftv/Learn_Energy_Excel.png)
 
 ##Gantt Chart for sprint 2:
+![](https://s12.postimg.org/hux2jh40d/sprint2_Gantt_Excel.png)
