@@ -832,3 +832,47 @@ Tests:
 
 # Sprint 2 Additions:
 
+## Prioritization of the System Features:
+
+Here we will look into doing these website system features in the following order, we may working on features several in parallel depending on how we can get things done or if the user stories are related to each other enough.
+
+1. User (Vendor, Purchaser, Admin)
+- Sign up, authentications by admin, login, logout
+- User Stories: 1.0
+
+2. Vendor
+- User Stories: 1.1, 1.2, 1.3, 1.5, 1.6, 1.7, 1.8
+
+3. Purchaser
+- Edit own profile
+- search courses 
+- Bookmark courses/vendors
+- Generate search list
+- User Stories: 2.0, 2.1, 2.3, 2.4, 2.5
+
+4. Purchaser
+- Send EI and RFP, contacts
+- Accept EI and RFP
+
+5. Admin
+- Receive notifications
+- View Vendor/Purchaser Information
+- User Stories: 3.0, 3.1, 3.2, 3.3, 3.4
+
+6. Vendor
+- Extra marketing feature (ie. videos, feature articles)
+- User Stories: 1.4
+
+7. Additional Resource
+- User Stories: 4.0, 4.1, 4.2
+
+## MVP
+
+Our MVP would consist of 3 of the 4 users (Admin, Vendor, Purchaser) with the 4th being added on if time permits (additional resource). In terms of system features we would want:
+- The Admin to be able to accept/decline new users, receive notifications on vendor/purchaser activity.
+- The Vendor to be able to create/edit courses; ability to add at least images to the the courses.
+- The Purchaser to be able to search for vendors/courses; sign up for courses.
+- The EOI and RFP would be a key feature to have in the MVP; where the purchaser can send EOIs and RFPs to specific vendors about custom training.
+- Each user would have there own kind of profile page
+
+
