@@ -836,35 +836,38 @@ Tests:
 
 Here we will look into doing these website system features in the following order, we may working on features several in parallel depending on how we can get things done or if the user stories are related to each other enough.
 
-1. User (Vendor, Purchaser, Admin)
-* Sign up, authentications by admin, login, logout
-* User Stories: 1.0
+1. User (Vendor, Purchaser, Admin):
 
-2. Vendor
-* User Stories: 1.1, 1.2, 1.3, 1.5, 1.6, 1.7, 1.8
+-> Sign up, authentications by admin, login, logout
+
+-> User Stories: 1.0
+
+2. Vendor:
+
+-> User Stories: 1.1, 1.2, 1.3, 1.5, 1.6, 1.7, 1.8
 
 3. Purchaser
-* Edit own profile
-* search courses 
-* Bookmark courses/vendors
-* Generate search list
-* User Stories: 2.0, 2.1, 2.3, 2.4, 2.5
+-> Edit own profile
+-> search courses 
+-> Bookmark courses/vendors
+-> Generate search list
+-> User Stories: 2.0, 2.1, 2.3, 2.4, 2.5
 
 4. Purchaser
-* Send EI and RFP, contacts
-* Accept EI and RFP
+-> Send EI and RFP, contacts
+-> Accept EI and RFP
 
 5. Admin
-* Receive notifications
-* View Vendor/Purchaser Information
-* User Stories: 3.0, 3.1, 3.2, 3.3, 3.4
+-> Receive notifications
+-> View Vendor/Purchaser Information
+-> User Stories: 3.0, 3.1, 3.2, 3.3, 3.4
 
 6. Vendor
-* Extra marketing feature (ie. videos, feature articles)
-* User Stories: 1.4
+-> Extra marketing feature (ie. videos, feature articles)
+-> User Stories: 1.4
 
 7. Additional Resource
-* User Stories: 4.0, 4.1, 4.2
+-> User Stories: 4.0, 4.1, 4.2
 
 ## MVP
 
