@@ -18,6 +18,8 @@ The **course class** is mainly comprised of a list of courses and can have tags 
 
 Our **request class** is mainly a class which keeps contains what type of request it is. As of right now it is just expression of interest or a proposal for a course. It is also in relation to a **form class** which will provide form provided that there is a proposal. 
 
+Our data is stored within firebase and we will be using the firebase database calls to store and call information from the database. Firebase database is stored in a tree like structure which allows us to create multiple classes within the tree and branch off to contain details about a class. 
+
 ##Class Diagrams
 
 ![](https://github.com/learnenergy401/learnenergy401/blob/master/Document%20Images/Screen%20Shot%202016-09-30%20at%201.14.01%20PM.png)
