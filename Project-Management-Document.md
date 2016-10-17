@@ -6,7 +6,7 @@ https://docs.google.com/a/ualberta.ca/document/d/1ASJeyeCpUYVIsCsimfdP_1oQS4nuId
 * Implement home page and link it to other relative pages --- 2nd Oct
 * Finish the registration system --- 4th Oct
 * Test functions and do the code review --- 7th Oct
-* Continue working on left parts until sprint 2
+* Continue working on left parts until sprint 2 --- 17 Oct
 
 ##The team members’ roles:
 * Josh Deng: Programmer, code reviewer
