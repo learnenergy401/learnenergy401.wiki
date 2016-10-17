@@ -18,6 +18,8 @@ This project plans to provide an environment where educational providers, known 
 
 * __Request For Proposal (RPF):__ Users can send out RFPs to vendors of their choice to request for custom training with details about what they would like.
 
+Note EOIs and RFPs are used only if the purchaser is interested in getting custom training.
+
 ##Storyboarding:
 
 
