@@ -24,7 +24,7 @@ Our data is stored within firebase and we will be using the firebase database ca
 
 ##Class Diagrams
 
-![](https://github.com/learnenergy401/learnenergy401/blob/master/Document%20Images/Screen%20Shot%202016-09-30%20at%201.14.01%20PM.png)
+![](https://github.com/learnenergy401/learnenergy401/blob/master/Document%20Images/LearnEnergy%20Class%20Diagrams.png?raw=true)
 
 Here we have our classes and the variables and methods that we will use to call them. 
 
@@ -33,6 +33,8 @@ Just as in our ER diagram, the main class is our user class which contains infor
 User courses is a class which gathers all the ids from user, courses and requests and put its into a list. This is needed as it allows us to keep track of which user has either expressed interest in a course or has proposed to a course. Here we have methods which let us get the user course list and from this we can either search through it to find what we need or edit it if say a user decides they want to change their expression of interest into a proposal. 
 
 Course class is a class where it contains a list of courses that vendors have created. Here we can look through the list of courses in order to gather information of a course. It is also in relation to the tag class which is what is used to categorize courses.
+
+SignUpList class is a class that contains a list of users who want to be part of the site. They will fill in their information and then it will notify an admin. The admin then decides to accept or reject the user. If accepted, the user is successfully added onto the site. 
 
 These classes will be created in our firebase database where we will then be able to call them by their unique id's or by the fields that are provided. Firebase when creating a new object into the database will assign an unique key to it which we can use to gather the data. For example, by creating the class "Courses", every time a course is added, firebase will assign it an unique key which will then contain information about that course. Firebase database works in a tree like format for storing its data. 
 
