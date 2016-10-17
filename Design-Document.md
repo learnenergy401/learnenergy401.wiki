@@ -6,7 +6,7 @@ Our project is a web based project and will follow a service oriented architectu
 
 ##Entity-Relationship Diagram
 
-![](https://github.com/learnenergy401/learnenergy401/blob/master/Document%20Images/Screen%20Shot%202016-09-30%20at%201.04.27%20PM.png)
+![](https://github.com/learnenergy401/learnenergy401/blob/master/Document%20Images/ER%20diagram.png?raw=true)
 
 Here we have our classes defined as our entities and and we have our relationships between them. 
 
