@@ -30,6 +30,8 @@ User courses is a class which gathers all the ids from user, courses and request
 
 Course class is a class where it contains a list of courses that vendors have created. Here we can look through the list of courses in order to gather information of a course. It is also in relation to the tag class which is what is used to categorize courses.
 
+These classes will be created in our firebase database where we will then be able to call them by their unique id's or by the fields that are provided. Firebase when creating a new object into the database will assign an unique key to it which we can use to gather the data. For example, by creating the class "Courses", every time a course is added, firebase will assign it an unique key which will then contain information about that course. Firebase database works in a tree like format for storing its data. 
+
 ## Sequence Diagrams
 
 ### Admin
@@ -37,12 +39,12 @@ Course class is a class where it contains a list of courses that vendors have cr
 
 In our sequence diagram for the Admin, the user would log and be authenticated by the data base. Once logged in, the admin can receive notifications from other users. If there are notifications that need certain admin approvals or declines the admin can do so.
 
-### Buyer
+### Purchaser
 ![](https://github.com/learnenergy401/learnenergy401/blob/master/Document%20Images/Screen%20Shot%202016-09-30%20at%201.21.03%20PM.png)
 
 This is the sequence diagram for the buyer/purchaser. The purchaser must login and be authenticated by the database first. Then the purchaser can search for courses in the database and get a list returned to them. After a purchaser finds a course they can send an EOI to the vendor. The vendor then send a proposal back to the purchaser where they can accept or decline the offer. After an accept, finalizations of the proposal can commence.
 
-### Purchaser
+### Vendor
 ![](https://github.com/learnenergy401/learnenergy401/blob/master/Document%20Images/Screen%20Shot%202016-09-30%20at%201.21.18%20PM.png)
 
 This is the sequence diagram for the seller/vendor. Like everyone else the vendor must log in and be authenticated by the database before being able to do anything. A vendor can create a course. It can also do transactions between purchasers who are showing EOI and would like to accept the vendor's proposals.
