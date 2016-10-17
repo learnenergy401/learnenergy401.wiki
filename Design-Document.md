@@ -25,7 +25,6 @@ Our data is stored within firebase and we will be using the firebase database ca
 ##Class Diagrams
 
 ![](https://github.com/learnenergy401/learnenergy401/blob/master/Document%20Images/LearnEnergy%20Class%20Diagrams.png?raw=true)
-
 Here we have our classes and the variables and methods that we will use to call them. 
 
 Just as in our ER diagram, the main class is our user class which contains information about the user and has methods which allow us to grab information about a user. It is in relation to the role class which is an integer which determines what kind of user it is. The relationship that we determined this to be was an one to one relationship as each user can only have one role and they must have a role in order to be a user. Users are also related to the notification class which we determined the relationship to be many to many as many users can have many notifications. This is mainly because users may be notified on different things. 
