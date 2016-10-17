@@ -34,6 +34,9 @@ p.s. It does not work on safari somehow, use chrome instead please.
 ###Course Detail
 ![](https://github.com/learnenergy401/learnenergy401/blob/master/Document%20Images/FluidUI%20Screenshots/Course%20Detail.PNG)
 
+###Apply For Course
+![](https://github.com/learnenergy401/learnenergy401/blob/master/Document%20Images/FluidUI%20Screenshots/ApplyForCourses.PNG)
+
 ###EOI1
 ![](https://github.com/learnenergy401/learnenergy401/blob/master/Document%20Images/FluidUI%20Screenshots/EOI1.PNG)
 
