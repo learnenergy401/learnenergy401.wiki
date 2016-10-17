@@ -22,7 +22,7 @@ Note EOIs and RFPs are used only if the purchaser is interested in getting custo
 
 ##Storyboarding:
 
-
+See Fluid Storyboard UI wiki page.
 
 ##Use Case Diagram:
 
