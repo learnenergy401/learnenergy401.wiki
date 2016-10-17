@@ -891,6 +891,7 @@ Our MVP would consist of 3 of the 4 users (Admin, Vendor, Purchaser) with the 4t
 - The Vendor to be able to create/edit courses; ability to add at least images to the the courses.
 - The Purchaser to be able to search for vendors/courses; sign up for courses.
 - The EOI and RFP would be a key feature to have in the MVP; where the purchaser can send EOIs and RFPs to specific vendors about custom training.
-- Each user would have there own kind of profile page
+- Each user would have their own kind of profile page
+- New users are able to sign up for the site by filling out information fields
 
 
