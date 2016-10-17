@@ -137,3 +137,18 @@
 ###Oct.03.16 - TA Meeting:
     
     ...
+
+###Oct.12.16 - Client Meeting:
+
+    Clarification of what expression of interest and proposal was.
+
+    Things discussed are as follows: 
+
+    - vendors include key words in their courses for purchasers to search. “search words”
+    - EoI or proposal is for a custom course that a purchaser wants
+    - purchaser search and then makes a purchase. can contact vendor for more information
+    - when a purchaser purchases a course, if the vendor has it in their facility then all course material would be provided. if its e learning it will be provided immediately. 
+    - purchaser does search -> 10 companies to develop course they want -> send out request for expression of interest from those companies -> receive 8 back and then they send 3 RFP
+    - purchasers can search for specific courses or for companies
+    - transaction initialized by the purchaser and the vendor responds to it
+    - you do a search and you get a list of courses that are your search results and you are able to sort them. list of searched courses should be listed first by matched criteria and then by cost
