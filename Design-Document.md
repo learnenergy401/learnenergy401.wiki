@@ -18,6 +18,8 @@ The **course class** is mainly comprised of a list of courses and can have tags 
 
 Our **request class** is mainly a class which keeps contains what type of request it is. As of right now it is just expression of interest or a proposal for a course. It is also in relation to a **form class** which will provide form provided that there is a proposal. 
 
+The **signUpList class** is a class where users will sign up by filling the proper forms (email and password and other details) and it will then notify admins. If the admins accept then those users will be successfully added to our website as a valid user. 
+
 Our data is stored within firebase and we will be using the firebase database calls to store and call information from the database. Firebase database is stored in a tree like structure which allows us to create multiple classes within the tree and branch off to contain details about a class. 
 
 ##Class Diagrams
