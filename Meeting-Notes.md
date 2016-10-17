@@ -136,7 +136,8 @@
 
 ###Oct.03.16 - TA Meeting:
     
-    ...
+    - Discussed how things are going
+    - what we should be working on for sprint 2
 
 ###Oct.12.16 - Client Meeting:
 
@@ -152,3 +153,7 @@
     - purchasers can search for specific courses or for companies
     - transaction initialized by the purchaser and the vendor responds to it
     - you do a search and you get a list of courses that are your search results and you are able to sort them. list of searched courses should be listed first by matched criteria and then by cost
+
+###Oct.27.16 - TA Meeting:
+
+    - ...
