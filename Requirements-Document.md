@@ -838,7 +838,7 @@ Tests:
 
 Here we will look into doing these website system features in the following order, we may working on several features in parallel depending on how we can get things done or if the user stories are related to each other enough.
 
-__1. User (Vendor, Purchaser, Admin):__
+__1. User (Vendor, Purchaser, Admin, Additional Resource):__
 
 -> Sign up, authentications by admin, login, logout
 
