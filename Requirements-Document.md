@@ -14,9 +14,9 @@ This project plans to provide an environment where educational providers, known 
 
 * __Additional Resource:__ will be able to have their website list on the LearnEnergy website as an “additional resource”
 
-* __Expression of Interest (EOI):__ Users who check this on the course will notify the vendor of that course that the user is interested in their coue
+* __Expression of Interest (EOI):__ Users can send out EOIs to vendors of their choice to show they are interested in custom training.
 
-* __Request For Proposal (RPF):__ Users who submit proposals are given a form where they can fill out to purchase a course
+* __Request For Proposal (RPF):__ Users can send out RFPs to vendors of their choice to request for custom training with details about what they would like.
 
 ##Storyboarding:
 
@@ -834,39 +834,52 @@ Tests:
 
 ## Prioritization of the System Features:
 
-Here we will look into doing these website system features in the following order, we may working on features several in parallel depending on how we can get things done or if the user stories are related to each other enough.
+Here we will look into doing these website system features in the following order, we may working on several features in parallel depending on how we can get things done or if the user stories are related to each other enough.
 
-1. User (Vendor, Purchaser, Admin):
+__1. User (Vendor, Purchaser, Admin):__
 
 -> Sign up, authentications by admin, login, logout
 
 -> User Stories: 1.0
 
-2. Vendor:
+__2. Vendor:__
 
 -> User Stories: 1.1, 1.2, 1.3, 1.5, 1.6, 1.7, 1.8
 
-3. Purchaser
+__3. Purchaser:__
+
 -> Edit own profile
+
 -> search courses 
+
 -> Bookmark courses/vendors
+
 -> Generate search list
+
 -> User Stories: 2.0, 2.1, 2.3, 2.4, 2.5
 
-4. Purchaser
+__4. Purchaser:__
+
 -> Send EI and RFP, contacts
+
 -> Accept EI and RFP
 
-5. Admin
+__5. Admin__
+
 -> Receive notifications
+
 -> View Vendor/Purchaser Information
+
 -> User Stories: 3.0, 3.1, 3.2, 3.3, 3.4
 
-6. Vendor
+__6. Vendor__
+
 -> Extra marketing feature (ie. videos, feature articles)
+
 -> User Stories: 1.4
 
-7. Additional Resource
+__7. Additional Resource:__
+
 -> User Stories: 4.0, 4.1, 4.2
 
 ## MVP
