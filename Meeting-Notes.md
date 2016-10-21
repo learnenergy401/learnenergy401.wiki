@@ -154,6 +154,10 @@
     - transaction initialized by the purchaser and the vendor responds to it
     - you do a search and you get a list of courses that are your search results and you are able to sort them. list of searched courses should be listed first by matched criteria and then by cost
 
-###Oct.27.16 - TA Meeting:
+###Oct.17.16 - TA Meeting:
 
+    - Feedback give on sprint 2
+    - What needs to be fixed on documents
+
+###Oct.21.16 - Team Meeting:
     - ...
