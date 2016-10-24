@@ -44,7 +44,7 @@ Goal: The vendor can login and out after making an account.
 
 Trigger: user clicks login and creates an account or logins in if they already have an account.
 
-Precondition: user wants to create an account.
+Precondition: there is a webpage to allow for a user to signup and login/logout
 
 Postcondition: An account is made and the user has access to their profile
 
@@ -81,7 +81,7 @@ Goal: The vendor can add courses to their profile
 
 Trigger: user heads to there profile and clicks add course
 
-Precondition: user wants to add a course to advertise themselves
+Precondition: there is a portion on the users profile webpage that lets them add courses
 
 Postcondition: a course is added to their profile as is visible on the website
 
@@ -114,7 +114,7 @@ Goal: The vendor can add course details to their courses
 
 Trigger: user heads to there profile and clicks edit courses
 
-Precondition: user wants to add details to course
+Precondition: there is a form on the creation course page to enter in details
 
 Postcondition: course details is added
 
@@ -149,7 +149,7 @@ Goal: The vendor can edit course details
 
 Trigger: user heads to there profile and clicks edit course
 
-Precondition: user wants to edit course
+Precondition: there is already a created course which can be edited
 
 Postcondition: a course is edited with new details
 
@@ -184,7 +184,7 @@ Goal: The vendor can use marketing tools for their courses
 
 Trigger: user heads to there profile and clicks marketing tools.
 
-Precondition: user wants to market their courses to purchasers
+Precondition: there are extra options in the website that allow the user to have marketing tools
 
 Postcondition: a course is marketed using the tools given
 
@@ -219,7 +219,7 @@ Goal: The vendor can add tags to their courses
 
 Trigger: user heads to there profile and clicks edit course and adds tags
 
-Precondition: user wants to add tags to their course
+Precondition: during the creation of a course, there is an area on the webpage that allows a user to add tags (up to 5)
 
 Postcondition: tags are added to their course
 
@@ -254,7 +254,7 @@ Goal: The vendor can view other vendors
 
 Trigger: user browses vendors
 
-Precondition: user wants browse vendors
+Precondition: there are other vendors in the database that show up on the website
 
 Postcondition: user is able to view vendors
 
@@ -289,7 +289,7 @@ Goal: The vendor can view who is in their courses
 
 Trigger: user heads to there profile and clicks courses and clicks view participants
 
-Precondition: user wants to see who is in their courses
+Precondition: there are users enrolled into the course
 
 Postcondition: user can see a list of participants
 
@@ -319,7 +319,7 @@ Goal: The vendor can transfer files to purchasers in their courses
 
 Trigger: user heads to there profile and clicks on course and clicks send file
 
-Precondition: user wants to send file to purchases
+Precondition: there is a part in the course webpage for the vendor that allows file transfers to course users
 
 Postcondition: purchaser receives file
 
@@ -354,7 +354,7 @@ Goal: The purchaser can search for vendors based on category, tags, etc.
 
 Trigger: Purchasers have a search button where they can press to open up a search prompt they can fill and then submit to return a list of courses
 
-Precondition: Purchaser wants to see the list of courses
+Precondition: there are vendors in the database that can be found on the website using the search
 
 Postcondition: Purchaser sees the list of courses
 
@@ -389,7 +389,7 @@ Goal: The purchaser can leave reviews on vendors for others to see
 
 Trigger: Purchasers have a rating system they can fill out under a vendor page
 
-Precondition: Purchaser wants to review a vendor
+Precondition: the generated list for the user can edit this list and rank the vendors
 
 Postcondition: Purchaser can rate a vendor
 
@@ -425,7 +425,7 @@ Goal: The purchaser can contact vendors about details of a course
 
 Trigger: Purchasers can press a button on the course page to send a message to the vendor for that course
 
-Precondition: Purchaser wants to talk to vendor
+Precondition: contact information on the user is available
 
 Postcondition: Purchaser can leave a message or notification for a vendor
 
@@ -457,7 +457,7 @@ Goal: The purchaser can leave information about themselves for vendors to see
 
 Trigger: Purchasers can edit their profile to add information about themselves
 
-Precondition: Purchaser wants to to provide information about themselves
+Precondition: users have a portion on their profile page that allows then to display information about themselve
 
 Postcondition: Purchaser can upload information about themselves
 
@@ -490,7 +490,7 @@ Goal: The purchaser can create a list of vendors, resort the list and print it.
 
 Trigger: Purchasers wants to create a list of vendors of their choice.
 
-Precondition: Purchaser wants to create a list of vendors
+Precondition: there are vendors in the database that can be viewed on the website
 
 Postcondition: Purchaser printed a list of vendors
 
@@ -524,7 +524,7 @@ Goal: The purchaser can save vendors to their profile
 
 Trigger: Purchasers wants to save a vendor
 
-Precondition: Purchaser would like to save a vendor to their profile
+Precondition: there are vendors in that database and a purchaser can "bookmark" them to there profile
 
 Postcondition: Purchaser can see the vendor saved in their profile
 
@@ -559,7 +559,7 @@ Goal: The admin will be notified when there is vendor/purchaser activity or new 
 
 Trigger: Admins will see a pop up on their profile and they can click it to see what notification it is
 
-Precondition: Admin wants to be notified on activities
+Precondition: there has been activity from the purchaser or vendor on the website that requires the admin to be notified
 
 Postcondition: Admin will get notifications
 
@@ -594,7 +594,7 @@ Goal: The admin can see all of the information between vendors and purchasers
 
 Trigger: Admins can search for users and click on them to see further details about them
 
-Precondition: Admin wants to view information about vendors and purchasers
+Precondition: there are vendors and purchasers in the system
 
 Postcondition: Admin can search for information by accessing the database
 
@@ -627,7 +627,7 @@ Goal: The admin can review and approve purchasers before they gain access to the
 
 Trigger: Admins are notified about new purchasers and can click to approve them or not
 
-Precondition: Admin wants be able to give access to purchasers
+Precondition: there are purchasers waiting to be approved
 
 Postcondition: Admin either approve purchaser accounts or not 
 
@@ -664,7 +664,7 @@ Goal: The admin can review and approve vendors before they gain access to the si
 
 Trigger: Admins are notified about new vendors and can click to view the form they submit to tell if they are legitimate or not and then can click to approve them or not
 
-Precondition: Admin wants be able to give access to vendors
+Precondition: there are vendors waiting to be approved
 
 Postcondition: Admin either approve vendor accounts or not 
 
@@ -707,7 +707,7 @@ Goal: The admin can manage users of the site
 
 Trigger: Admins are able to access a list of users and then click on the user and be able to change any details they desire about a user
 
-Precondition: Admin wants be manage users
+Precondition: there are users in the database
 
 Postcondition: Admin are allowed to manage users 
 
@@ -744,7 +744,7 @@ Goal: The additional resource user can login and out after making an account.
 
 Trigger: user clicks login and creates an account or logins in if they already have an account.
 
-Precondition: user wants to create an addition resource account.
+Precondition: there is a webpage to allow for registration
 
 Postcondition: An account is made and the user can upload links
 
@@ -780,7 +780,7 @@ Goal: The additional resource user can link websites.
 
 Trigger: After logging in they can click a button where they can post a link to a website
 
-Precondition: Additional resource wants to link a website
+Precondition: there is a page on the the website for addition users
 
 Postcondition: A website link is uploaded
 
@@ -813,7 +813,7 @@ Goal: The additional resource user can communicate with users who want to access
 
 Trigger: Purchasers are asking for assistance or information
 
-Precondition: Addition resource wants to help a user
+Precondition: there is contact information available on the users profile
 
 Postcondition: Additional resource can communicate in some form with the user
 
