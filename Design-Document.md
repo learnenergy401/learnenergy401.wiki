@@ -4,6 +4,9 @@ https://docs.google.com/a/ualberta.ca/document/d/1AWHVUshDM9ACD9GusYXnIT2YjdnCvt
 
 Our project is a web based project and will follow a service oriented architecture. The project will follow RESTful API calls as this project is primarily a web based project and REST is commonly used for web development. Our project will be a site which contains a list of courses were users, mainly purchasers and vendors can access and post courses to gather interest among the rest of the community.
 
+##Component Diagram
+![](https://github.com/learnenergy401/learnenergy401/blob/master/Document%20Images/Component%20Diagram.png)
+
 ##Entity-Relationship Diagram
 
 ![](https://github.com/learnenergy401/learnenergy401/blob/master/Document%20Images/ER%20diagram.png?raw=true)
