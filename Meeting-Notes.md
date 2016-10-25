@@ -161,3 +161,10 @@
 
 ###Oct.21.16 - Team Meeting:
     - ...
+
+###Oct.24.16 - TA Meeting:
+
+    - Discussed Progress on Sprint 3
+    - Plans to complete 5 full stories by the next TA meeting
+
+###Oct.26.16 - Team Meeting:
