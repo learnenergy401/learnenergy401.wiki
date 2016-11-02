@@ -447,7 +447,7 @@ Tests:
 
 1.2 Can the vendor see who the notification is from?
 
-####__2.3 I want to upload my own information for vendors to see__
+####__2.3 I want to edit my own information for vendors to see__
 
 Use Case Name: PurchaserInformation
 
