@@ -27,4 +27,4 @@ https://docs.google.com/a/ualberta.ca/document/d/1ASJeyeCpUYVIsCsimfdP_1oQS4nuId
 ##Gantt Chart for sprint 3:
 ![](https://s18.postimg.org/cl8lo049l/1st_Work_Plan.png)
 ![](https://s16.postimg.org/vc5nmtod1/2nd_Work_Plan.png)
-![](https://s12.postimg.org/x93chz7gd/sprint3screenshot.png)
+![](https://s22.postimg.org/llb4su6ep/sprint3screenshot.png)
