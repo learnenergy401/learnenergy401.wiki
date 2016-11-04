@@ -29,4 +29,4 @@ https://docs.google.com/a/ualberta.ca/document/d/1ASJeyeCpUYVIsCsimfdP_1oQS4nuId
 ![](https://s16.postimg.org/vc5nmtod1/2nd_Work_Plan.png)
 ![](https://s22.postimg.org/llb4su6ep/sprint3screenshot.png)
 
-In this sprint we are trying to get the minimum workable version of our project, so some pages may not have good UI, we will keep improving them in following days.
+In this sprint we are trying to get the minimum workable version of our project, so some pages may not have good UI, we will keep improving them in following days. And task 1 to 15 are supposed to be done in sprint 3, left ones are our plan for next sprint.
