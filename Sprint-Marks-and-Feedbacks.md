@@ -9,7 +9,7 @@
 
 ### Project Management [20/20]
 
-# Learn Energy Sprint 2 [95/100]
+# Sprint 2 [95/100]
 Overview:
 The team has a clear view of their logic design. They have an ER diagram and a class diagram. The logic design does contain a couple of flaws but seems to be solid in general. They also have documented the reasoning they used to decide about the relationships between their entities. As for the data flow they have pointed out in their repository that they are making a web application however the details of their components are not explained since their repository is missing Components diagram.
 They are working with firebase at the backend and they managed to implement a couple of stories already therefore there should not be any unclear API/library that they need to assess.
@@ -29,3 +29,13 @@ The team's logic design does contain a couple of flaws such as redundant classes
 ### code and implementation [15/15]
 
 ### Project Management [20/20]
+
+
+# Sprint 3 [95/100]
+
+### Code [60/65]
+The team had 11 stories to do and did all of them. However, the user interface for these stories could improve in some places. Forms and menus could look better. Some css glitches can be seen such as course videos being cut in half and not completely visible.
+### Documentation [10/10]
+### Testing [15/15]
+### Project Management [10/10]
+
