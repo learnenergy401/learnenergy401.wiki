@@ -160,7 +160,7 @@
     - What needs to be fixed on documents
 
 ###Oct.21.16 - Team Meeting:
-    - ...
+    - Discussed what needs to be finished, who's working on what, who needs help with what.
 
 ###Oct.24.16 - TA Meeting:
 
@@ -168,3 +168,30 @@
     - Plans to complete 5 full stories by the next TA meeting
 
 ###Oct.26.16 - Team Meeting:
+    - Update on progress of user stories being worked on for sprint 3.
+
+###Nov.03.16 - Team Meeting:
+    - Met up to finalize and finish up everything needed for sprint 3.
+
+###Nov.07.16 - Team Meeting:
+    - Discussed what needed to be done for sprint 4, what needs to be fixed/worked on.
+    - Who is doing what.
+
+###Nov.09.16 - Client Meeting:
+    - Demoed what we had for the client
+    - Talked about progress, what we could do, what we need to cut/rework.
+    - Any changes that the client wanted.
+    - Feedback from client.
+
+###Nov.18.16 - Team Meeting:
+    -???
+
+###Nov.19.16 - Team Meeting:
+    -???
+
+###Nov.20.16 - Team Meeting:
+    -???
+
+###Nov.21.16 - TA Meeting:
+   -???
+
