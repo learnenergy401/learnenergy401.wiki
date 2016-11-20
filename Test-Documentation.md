@@ -4,8 +4,8 @@
 - you can find our selenium tests in Selenium_Tests folder
 
 0. ---
-    --> use test_login to log into the test account
-    --> use test_logout to log out of the test account
+    use test_login to log into the test account
+    use test_logout to log out of the test account
 
 1. ---
     --> use test_ad_signup to sign up an additional user
