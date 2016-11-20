@@ -3,11 +3,30 @@
 - go into firefox and run the selenium extension (https://addons.mozilla.org/en-US/firefox/addon/selenium-ide/)
 - you can find our selenium tests in Selenium_Tests folder
 
----
-- use: file "ADregister" and run it to sign up an additional user
-- use: file "PurchaserSignup" and run it to sign up a purchaser user
-- use: file "VendorSignup" and run it to sign up a vendor user
+0. ---
+- use test_login to log into the test account
+- use test_logout to log out of the test account
 
----
-- use: file "Login" and run it to test if a user can log in
-- use: file "Logout" and run it to test if a user can log out (run this file after running the "Login" file)
+1. ---
+- use test_ad_signup to sign up an additional user
+- use test_purchaser_signup to sign up a purchaser
+- use test_vendor_signup to sign up a vendor
+
+2. ---
+- use test_admin_login to log into the admin account
+- use test_view_candidates to view the potential candidates (should see the ones from (1.))
+
+3. ---
+- use test_course_viewsearch to view the search portion of the website
+- use test_ad_view to view the portion of the website that shows additional users
+
+4. ---
+- use test_purchaser_login to login into the test purchaser account
+- use test_vendor_login to login into the test vendor account
+(admin should approves these accounts if they have not done so already)
+
+5. ---
+- use test_purchaser_updateprofile to update the profile of the test purchaser account
+(should be logged into the purchaser account before running test)
+- use test_vendor_updateprofile to update the profile of the test vendor account
+(should be logged into the vendor account before running test)
