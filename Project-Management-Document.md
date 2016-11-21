@@ -30,3 +30,9 @@ https://docs.google.com/a/ualberta.ca/document/d/1ASJeyeCpUYVIsCsimfdP_1oQS4nuId
 ![](https://s22.postimg.org/llb4su6ep/sprint3screenshot.png)
 
 In this sprint we are trying to get the minimum workable version of our project, so some pages may not have good UI, we will keep improving them in following days. And task 1 to 15 are supposed to be done in sprint 3, left ones are our plan for next sprint.
+
+##Gantt Chart for sprint 4:
+![](https://s22.postimg.org/4m7yll9g1/Learn_Energy_Sprint4.png)
+![](https://s22.postimg.org/5ac7qsis1/sprint4tasks.png)
+
+Most user stories are completed, two of them are not possible to finish since we have to change user structure in next sprint. UI will be improved after all user stories are done.
