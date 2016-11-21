@@ -27,6 +27,11 @@
 
 ---
     --> use test_purchaser_updateprofile to update the profile of the test purchaser account
-    (should be logged into the purchaser account before running test)
+    - (should be logged into the purchaser account before running test)
     --> use test_vendor_updateprofile to update the profile of the test vendor account
-    (should be logged into the vendor account before running test)
+    - (should be logged into the vendor account before running test)
+---
+    --> use test_submitrfp to create a test rfp form
+    - (should be logged into the purchaser account before running test)
+    --> use test_purchaser_vieweoirfp to view any eois or rfps available
+    - (should be logged into the purchaser account before running test)
