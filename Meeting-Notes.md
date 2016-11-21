@@ -183,14 +183,9 @@
     - Any changes that the client wanted.
     - Feedback from client.
 
-###Nov.18.16 - Team Meeting:
-    -???
-
 ###Nov.19.16 - Team Meeting:
-    -???
-
-###Nov.20.16 - Team Meeting:
-    -???
+    - Worked on things for sprint 4
+    - Finished user stories for sprint 4
 
 ###Nov.21.16 - TA Meeting:
     -???
