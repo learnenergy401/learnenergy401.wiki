@@ -2,6 +2,7 @@
 
 - go into firefox and run the selenium extension (https://addons.mozilla.org/en-US/firefox/addon/selenium-ide/)
 - you can find our selenium tests in Selenium_Tests folder
+- run the selenium tests at a medium speed
 
 ---
     --> use test_login to log into the test account
@@ -35,3 +36,5 @@
     - (should be logged into the purchaser account before running test)
     --> use test_purchaser_vieweoirfp to view any eois or rfps available
     - (should be logged into the purchaser account before running test)
+    --> use test_vendor_addcourse to add a test course
+    - (should be logged into a vendor account before running)
