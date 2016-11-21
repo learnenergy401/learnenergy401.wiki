@@ -20,6 +20,7 @@
 ---
     --> use test_course_viewsearch to view the search portion of the website
     --> use test_ad_view to view the portion of the website that shows additional users
+    --> use test_view_vendor to view vendors on the website
 
 ---
     --> use test_purchaser_login to login into the test purchaser account
