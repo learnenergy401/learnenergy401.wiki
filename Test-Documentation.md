@@ -14,7 +14,7 @@
 
 ---
     --> use test_admin_login to log into the admin account
-    --> use test_view_candidates to view the potential candidates (should see the ones from (1.))
+    --> use test_view_candidates to view the potential candidates
 
 ---
     --> use test_course_viewsearch to view the search portion of the website
