@@ -188,5 +188,12 @@
     - Finished user stories for sprint 4
 
 ###Nov.21.16 - TA Meeting:
-    -???
+    - Discussed what we are working on for sprint 5
+
+###Nov.28.16 - TA Meeting:
+    - Continuation of TA meeting from November 21
+    - Focus for this week
+
+###Nov.30.16 - Client Meeting:
+    - Demoed what we have finished to the client
 
