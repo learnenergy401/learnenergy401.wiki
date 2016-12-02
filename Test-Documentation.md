@@ -39,3 +39,6 @@
     - (should be logged into the purchaser account before running test)
     --> use test_vendor_addcourse to add a test course
     - (should be logged into a vendor account before running)
+---
+    --> use test_submiteoi to create a test eoi form
+    - (should be logged into the purchaser account before running test, and test_vendor_addcourse was previously run)
