@@ -36,3 +36,9 @@ In this sprint we are trying to get the minimum workable version of our project,
 ![](https://s22.postimg.org/5ac7qsis1/sprint4tasks.png)
 
 Most user stories are completed, two of them are not possible to finish since we have to change user structure in next sprint. UI will be improved after all user stories are done.
+
+##Gantt Chart for sprint 5:
+![](https://s13.postimg.org/4bjvdryhf/sprint5tasks.png)
+![](https://s13.postimg.org/t63d7ujbn/sprint5ganttchart.png)
+
+After talked with the client, we shifted some requirements to wish list, since we don't get enough time to complete all of them, most user stories remain the same and have been done.
