@@ -1,4 +1,4 @@
-#LearnEnergy Marketplace:Future Developers & Administrators
+#LearnEnergy Marketplace: Future Developers & Administrators
 ---
 
 ##To get our system: 
