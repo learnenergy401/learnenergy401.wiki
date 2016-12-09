@@ -38,4 +38,52 @@ The team had 11 stories to do and did all of them. However, the user interface f
 ### Documentation [10/10]
 ### Testing [15/15]
 ### Project Management [10/10]
+-------------------------------
+# Learn Energy Sprint 4 [90/100]
 
+### Code [55/55]
+The team had 6 stories to do for this sprint. All 6 are complete
+### Documentation [10/10]
+The documentation is available and it contains descriptions for newly developed stories.
+### Testing [15/25]
+All 6 stories were tested, however all selenium tests are missing assertion expressions. The team were asked to fix this for the next sprint.
+### Project Management [10/10]
+The team has worked in a good balance and delivered all stories promised.
+
+
+------------------------
+# Learn Energy Sprint 5 [90/100]
+
+#### list the key jobs that the team accomplished and who did what; jobs can be screen development, REST API implementation, key interactive feature (like a search), ... whatever makes sense for the team
+    * chris, jimmy: Management of commits + some stories: authentication, viewing users, EOI RFP crud, bookmarking vendors for purchasers + screencast
+    * xidong and mingtuo: Setup project + some stories: 5 stories related to course, vendor list, general search, profile + most of the ui work + unit tests
+    * Omar: some administration related stories top to bottom + testing + bug fixes + documentation
+#### identify MVP and LVPs
+    * MVP: Josh Deng
+    * LVP: Omar Zioueche
+#### describe the testing work that the team has done (unit tests, manual scripts, selenium scripts, ...) and the coverage of these tests (how well have they explored their functionality? how confident are you that it works?)
+    * 15 selenium tests 55 unit tests all working
+#### describe the key problems (incomplete work) of the project (stories completeness)
+    * two weaks ago client added 5 new stories
+        4 are completed,
+        1 is not easy to do it needs major refactoring in the domain
+    * two days ago they figured they did one of the stories different from what the client wanted
+    they think this miscommunication is their fault and that they would be able to deliver the story in two days if they had time
+    * client might not have been so reasonable
+        * added 12 fixes / feature
+#### develop an estimate of the amount of work done (in LOC of actual code developed)
+    * back-end 2000 lines of code
+    * front-end 7000 lines of code
+#### documentation
+    * present
+
+
+### Code [40/45]
+
+### Documentation [10/10]
+
+### Testing [35/35]
+
+### Project Management [10/10]
+
+Based on your demonstration to her, Dr. Stroulia has adjusted your mark to "90".  Please contact her if you have any questions regarding this.
